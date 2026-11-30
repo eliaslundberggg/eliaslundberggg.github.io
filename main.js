@@ -11,16 +11,16 @@
    ========================================================= */
 const STRIPE_LINKS = {
   // Personalized coaching (recurring / monthly)
-  swimCoaching:  "", // $165 / month
-  fullTriathlon: "", // $300 / month
-  videoAnalysis: "", // $300 one-time
+  swimCoaching:  "https://buy.stripe.com/28E14gbJe4yrbc81B9cAo00", // $180 / month
+  fullTriathlon: "https://buy.stripe.com/cNifZaaFa5Cv940bbJcAo01", // $300 / month
+  videoAnalysis: "https://buy.stripe.com/28E5kw8x2gh97ZWbbJcAo02", // $300 one-time
 
   // Workout plans (one-time)
-  block703:     "", // 3 Week 70.3 Swim Block, $50
-  ironmanPrep:  "", // 5 Big Ironman Prep Swims, $28
-  aerobicSpeed: "", // Aerobic with Speed Development, $40
-  technique:    "", // Technique Improvement, $28
-  threshold:    "", // Threshold Development, $40
+  block703:     "https://buy.stripe.com/8x2eV63cI3un6VS93BcAo03", // 3 Week 70.3 Swim Block, $50
+  ironmanPrep:  "https://buy.stripe.com/cNiaEQ14A5Cv94093BcAo04", // 5 Big Ironman Prep Swims, $28
+  aerobicSpeed: "https://buy.stripe.com/cNifZa14A5Cv7ZWfrZcAo05", // Aerobic with Speed Development, $40
+  technique:    "https://buy.stripe.com/4gM6oAfZu4yr3JG1B9cAo06", // Technique Improvement, $28
+  threshold:    "https://buy.stripe.com/dRm5kw28E8OHa84bbJcAo07", // Threshold Development, $40
 };
 
 // Wire up buy buttons
