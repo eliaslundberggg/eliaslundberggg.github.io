@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Greg Harper Coaching | Online Swim &amp; Triathlon Coach</title>
@@ -474,11 +474,12 @@
           <p>Tell me a little about yourself. I read every message personally and usually reply within 1–2 days.</p>
           <p class="signoff"><img src="assets/img/greg-avatar.jpg" width="150" height="150" alt="" class="avatar"> <span>Greg Harper<br><small>Swim &amp; triathlon coach</small></span></p>
         </div>
-        <form class="contact-form" name="contact" method="POST" action="https://formsubmit.co/1512ff741e02a0cc3dd8b190263aaf2a">
-          <input type="hidden" name="_subject" value="New message from gregharpercoaching.com">
-          <input type="hidden" name="_next" value="https://www.gregharpercoaching.com/thanks.html">
-          <input type="hidden" name="_template" value="table">
-          <p class="hidden-field"><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+        <form class="contact-form" name="contact" method="POST" action="https://api.web3forms.com/submit">
+          <input type="hidden" name="access_key" value="9971b78f-7d09-48c2-b769-58bde7adb5e2">
+          <input type="hidden" name="subject" value="New message from gregharpercoaching.com">
+          <input type="hidden" name="from_name" value="Greg Harper Coaching website">
+          <input type="hidden" name="redirect" value="https://www.gregharpercoaching.com/thanks.html">
+          <p class="hidden-field"><label>Leave this empty <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
           <div class="field">
             <label for="name">Name</label>
             <input id="name" name="name" type="text" autocomplete="name">
@@ -519,6 +520,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=9" defer></script>
+  <script src="main.js?v=10" defer></script>
 </body>
 </html>
