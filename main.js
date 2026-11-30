@@ -76,7 +76,15 @@ if (form) {
   email.addEventListener("blur", () => { if (email.value) validate(); });
   email.addEventListener("input", () => { if (email.getAttribute("aria-invalid") === "true") validate(); });
   form.addEventListener("submit", (e) => {
-    if (!validate()) { e.preventDefault(); email.focus(); }
+    if (!validate()) { e.preventDefault(); email.focus(); return; }
+    // Show progress and block double-submits while the form service responds
+    const btn = form.querySelector('button[type="submit"]');
+    if (btn) { btn.disabled = true; btn.textContent = "Sending\u2026"; }
+  });
+  // Re-enable the button if the visitor comes back with the browser's Back button
+  window.addEventListener("pageshow", () => {
+    const btn = form.querySelector('button[type="submit"]');
+    if (btn) { btn.disabled = false; btn.textContent = "Send message"; }
   });
 }
 
